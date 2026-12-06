@@ -1,8 +1,11 @@
 .hero {
+  padding: 188px 0;
   background-color: var(--navy);
 }
 
 .hero-title {
+  max-width: 496px;
+  margin: 0 auto 48px;
   font-size: 56px;
   line-height: 1.07;
   letter-spacing: 0.02em;
@@ -11,6 +14,12 @@
 }
 
 .order-button {
+  display: block;
+  min-width: 169px;
+  margin: 0 auto;
+  padding: 16px 32px;
+  border: 0;
+  border-radius: 4px;
   font: inherit;
   font-weight: 500;
   letter-spacing: 0.04em;

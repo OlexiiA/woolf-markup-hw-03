@@ -1,8 +1,18 @@
 .site-footer {
+  padding: 100px 0;
   background-color: var(--navy);
 }
 
 .footer-logo,
 .footer-text {
   color: var(--cloud);
+}
+
+.footer-logo {
+  display: inline-block;
+  margin-bottom: 16px;
+}
+
+.footer-text {
+  max-width: 264px;
 }

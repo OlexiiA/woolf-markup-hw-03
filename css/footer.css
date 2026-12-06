@@ -1,0 +1,8 @@
+.site-footer {
+  background-color: var(--navy);
+}
+
+.footer-logo,
+.footer-text {
+  color: var(--cloud);
+}

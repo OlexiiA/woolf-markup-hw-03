@@ -13,6 +13,7 @@
 
 .team-card {
   width: calc((100% - 72px) / 4);
+  border-radius: 0 0 4px 4px;
   background-color: var(--white);
 }
 
@@ -36,5 +37,5 @@
 }
 
 .team-info {
-  padding: 32px 0;
+  padding: 32px 16px;
 }
